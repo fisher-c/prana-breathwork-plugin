@@ -10,6 +10,9 @@ Prana brings its public breathwork catalog and guided-session protocol into Clau
 - "I'm stressed before a meeting. Choose a one-minute breathing practice to help me calm down"
 - "I want to wind down for sleep. What breathing practice should I try?"
 - "Compare Box Breathing and Equal Breathing"
+- "How do I do a physiological sigh?"
+- "I have ten minutes and I'm new to this. What should I practice?"
+- "Who should avoid Kapalabhati?"
 
 ## Shortcut commands
 
@@ -37,14 +40,14 @@ The server provides five read-only tools. None of them saves anything or changes
 | Tool | What it does |
 | --- | --- |
 | `list_breathing_techniques` | Lists the published Prana techniques |
-| `get_breathing_technique` | Explains one technique: steps, timing, intensity, and cautions. Claude compares techniques by looking up each one |
-| `recommend_breathing_session` | Suggests a conservative session from your stated preferences |
+| `get_breathing_technique` | Explains one technique: steps, timing, intensity, cautions, origin, and sources. Claude compares techniques by looking up each one |
+| `recommend_breathing_session` | Suggests a conservative session from your stated preferences, with cautions and up to two alternatives |
 | `prepare_guided_breathwork_session` | Prepares a short guided session with an in-chat timer where supported. The timer starts only when you press start |
-| `get_prana_session_link` | Returns a link to open the matching session in the Prana app |
+| `get_prana_session_link` | Returns a link to open the session in the Prana app, or the technique's page on the Prana website when the app can't open it |
 
 ## Breathing techniques
 
-Prana includes 13 techniques. You can ask for any of them by name, and guided sessions run from 1 to 15 minutes in whole minutes.
+Prana includes 23 techniques. You can ask for any of them by name, and guided sessions run from 1 to 15 minutes in whole minutes. Each technique has a page with steps, cautions, and sources at https://pranabreathworks.com/techniques.
 
 ### Beginner
 
@@ -55,21 +58,33 @@ Prana includes 13 techniques. You can ask for any of them by name, and guided se
 | Alternate Nostril Breathing | Nadi Shodhana | Balance, focus, stress relief | No |
 | Ocean Breath | Ujjayi | Focus, stress relief, relaxing | No |
 | Humming Bee Breath | Bhramari | Stress relief, sleep, relaxing | No |
-| Cooling Breath | — | Cooling, relaxing, stress relief | No |
+| Cooling Breath | Shitali | Cooling, relaxing, stress relief | No |
+| Hissing Breath | Sitkari | Cooling, relaxing, stress relief | No |
 | Calming Breath | 4-6 breathing | Relaxing, stress relief, balance | No |
 | Box Breathing | Square breathing | Stress relief, focus, balance | Yes |
 | Sleep Reset | 4-7-8 breathing | Sleep, relaxing, stress relief | Yes |
+| Physiological Sigh | Cyclic sighing | Stress relief, relaxing | No |
+| Resonance Breathing | Coherent breathing | Balance, focus, stress relief | No |
+| Belly Breathing | Diaphragmatic breathing | Relaxing, stress relief, balance | No |
+| Pursed-Lip Breathing | — | Relaxing, stress relief | No |
 
 ### Intermediate and advanced
 
-These are stronger practices, and each has its own cautions, such as pregnancy, heart conditions, high blood pressure, or anxiety. Claude shares them when you ask about a technique or start a session.
+These need more practice, and each has its own cautions, such as pregnancy, heart conditions, high blood pressure, or anxiety. Claude shares them when you ask about a technique or start a session.
 
 | Technique | Also known as | Level | Good for | Breath holds |
 | --- | --- | --- | --- | --- |
+| Left Nostril Breathing | Chandra Bhedana | Intermediate | Relaxing, cooling | No |
+| One-Nostril Exhale | Anuloma | Intermediate | Relaxing, focus | No |
+| One-Nostril Inhale | Pratiloma | Intermediate | Focus, balance | No |
+| Interrupted Breathing | Viloma | Intermediate | Focus, balance | Yes |
 | Skull-Shining Breath | Kapalabhati | Intermediate | Energizing, cleansing | No |
 | Bellows Breath | Bhastrika | Advanced | Energizing, cleansing | No |
 | Right Nostril Breathing | Surya Bhedana | Advanced | Energizing, focus | No |
 | Breath Retention | Kumbhaka | Advanced | Focus, balance | Yes |
+| Agnisar Kriya | — | Advanced | Energizing | Yes |
+
+Agnisar is explained with its cautions only. Prana doesn't time it or recommend it; learn it in person with an experienced teacher.
 
 ## Privacy and safety
 

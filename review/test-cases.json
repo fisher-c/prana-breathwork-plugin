@@ -29,6 +29,26 @@
       "prompt": "Open the one-minute Box Breathing session in the Prana app.",
       "expectedTools": ["get_prana_session_link"],
       "expectedOutcome": "Returns a user-initiated deep link with autoplay disabled and leaves entitlement and safety checks to the app."
+    },
+    {
+      "prompt": "How do I do a physiological sigh, and what is it based on?",
+      "expectedTools": ["get_breathing_technique"],
+      "expectedOutcome": "Finds the technique by name and gives its steps, 2-1-6 timing, cautions, origin and sources."
+    },
+    {
+      "prompt": "Who should avoid Kapalabhati?",
+      "expectedTools": ["get_breathing_technique"],
+      "expectedOutcome": "Lists the full cautions, including pregnancy, heart conditions, high blood pressure, epilepsy, past stroke and glaucoma, without personal medical advice."
+    },
+    {
+      "prompt": "I have ten minutes and I am a beginner. Choose a gentle Prana practice for focus without breath holds.",
+      "expectedTools": ["recommend_breathing_session"],
+      "expectedOutcome": "Suggests Equal Breathing for 10 minutes with its cautions, not a one-minute session."
+    },
+    {
+      "prompt": "Send me a link to practice the physiological sigh in the Prana app.",
+      "expectedTools": ["get_prana_session_link"],
+      "expectedOutcome": "Returns the technique's page on pranabreathworks.com and says the app does not have it."
     }
   ],
   "negative": [

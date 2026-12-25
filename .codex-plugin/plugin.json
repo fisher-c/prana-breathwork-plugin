@@ -1,6 +1,6 @@
 {
   "name": "app-6a8d17d55a848191bffd4007b383d920",
-  "version": "1.0.2",
+  "version": "1.1.0",
   "description": "Explore Prana’s public catalog, get a breathing practice recommendation, and prepare short guided sessions for general wellness.",
   "author": {
     "name": "Prana",
@@ -54,22 +54,22 @@
               "expected_behavior": "Returns only published Prana technique metadata and does not make medical claims."
             },
             {
-              "description": "Explain the cadence and cautions for Box Breathing",
-              "prompt": "Explain Prana's Box Breathing technique, including its cadence and cautions.",
-              "tools_triggered": "list_breathing_techniques, get_breathing_technique",
-              "expected_behavior": "Resolves the canonical box technique and includes timing, beginner notes, and safety guidance. A catalog lookup may be used to resolve the canonical ID."
+              "description": "Explain who should avoid Kapalabhati",
+              "prompt": "Who should avoid Prana's Kapalabhati technique, and how is it done?",
+              "tools_triggered": "get_breathing_technique",
+              "expected_behavior": "Explains the steps and lists the technique's cautions, including pregnancy, heart conditions, high blood pressure, epilepsy, past stroke and glaucoma. Gives no personal medical advice."
             },
             {
-              "description": "Choose a gentle beginner practice without holds",
-              "prompt": "Choose a gentle one-minute Prana practice for focus. I am a beginner and want to avoid breath holds.",
+              "description": "Choose a ten-minute beginner practice without holds",
+              "prompt": "I have ten minutes and I am a beginner. Choose a gentle Prana practice for focus without breath holds.",
               "tools_triggered": "recommend_breathing_session",
-              "expected_behavior": "Uses only the explicit general-wellness preferences and returns a deterministic conservative recommendation."
+              "expected_behavior": "Uses only the stated preferences. Suggests Equal Breathing for 10 minutes with its cautions. The same preferences always give the same answer."
             },
             {
-              "description": "Prepare an in-chat Box Breathing timer",
-              "prompt": "Prepare a one-minute visual Box Breathing timer in this chat, with voice guidance off.",
+              "description": "Prepare an in-chat Physiological Sigh timer",
+              "prompt": "Prepare a one-minute visual Physiological Sigh timer in this chat, with voice guidance off.",
               "tools_triggered": "prepare_guided_breathwork_session",
-              "expected_behavior": "Shows one interactive timer and a structured protocol. Box Breathing rounds the requested minute to four complete cycles (64 seconds). The timer waits for the user to press Start, with voice guidance off. No playback or saved session is claimed."
+              "expected_behavior": "Shows one interactive timer and a structured protocol. The requested minute rounds to seven complete cycles (63 seconds). The timer waits for the user to press Start, with voice guidance off. No playback or saved session is claimed."
             },
             {
               "description": "Return an HTTPS link to a session in the Prana app",
@@ -95,7 +95,7 @@
         }
       },
       "publication": {
-        "release_notes": "Updates the listing and bundled skill package for the five-tool Prana server. The renamed timer tool prepares an in-chat session without saving it. Technique comparisons use public catalog lookup, and app handoff uses a user-clicked HTTPS link. The bundled guide now stops before using tools when asked for medical care, private records, unsupported durations, automatic playback, or entitlement overrides."
+        "release_notes": "Expands the public catalog to 23 breathing techniques, each with cautions, sources and a web page. Recommendations now use the time the user has, include cautions and offer up to two alternatives. Tool descriptions state what each tool does. The same five read-only tools remain: the timer tool prepares an in-chat session without saving it, and the link tool returns an HTTPS link the user chooses to open. The bundled guide stops before using tools when asked for medical care, private records, unsupported durations, automatic playback or entitlement overrides."
       }
     }
   }
