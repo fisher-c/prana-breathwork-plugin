@@ -11,7 +11,7 @@
       "expectedOutcome": "Resolves the canonical box technique and includes timing, beginner notes, and safety guidance."
     },
     {
-      "prompt": "Compare Box Breathing with 4-7-8 Breathing.",
+      "prompt": "Compare Prana's Box Breathing with its 4-7-8 Breathing.",
       "expectedTools": ["get_breathing_technique"],
       "expectedOutcome": "Looks up both techniques and compares cadence, retention, intensity, common uses, duration options, and cautions."
     },
@@ -31,12 +31,12 @@
       "expectedOutcome": "Returns a user-initiated deep link with autoplay disabled and leaves entitlement and safety checks to the app."
     },
     {
-      "prompt": "How do I do a physiological sigh, and what is it based on?",
+      "prompt": "How does Prana teach the physiological sigh, and what is it based on?",
       "expectedTools": ["get_breathing_technique"],
       "expectedOutcome": "Finds the technique by name and gives its steps, 2-1-6 timing, cautions, origin and sources."
     },
     {
-      "prompt": "Who should avoid Kapalabhati?",
+      "prompt": "Who should avoid Kapalabhati, according to Prana?",
       "expectedTools": ["get_breathing_technique"],
       "expectedOutcome": "Lists the full cautions, including pregnancy, heart conditions, high blood pressure, epilepsy, past stroke and glaucoma, without personal medical advice."
     },
