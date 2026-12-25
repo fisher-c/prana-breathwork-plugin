@@ -45,6 +45,7 @@
   "extensions": {
     "com.openai": {
       "review": {
+        "demo_recording_url": "https://github.com/fisher-c/prana-breathwork-plugin/blob/openai-package/review/prana-chatgpt-walkthrough.mp4",
         "test_cases": {
           "positive": [
             {
