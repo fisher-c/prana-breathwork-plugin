@@ -1,8 +1,8 @@
 # Prana: Breathwork Meditation
 
-Breathwork and pranayama for calm, focus, sleep, and energy, inside Claude.
+Breathwork and pranayama for calm, focus, sleep, and energy.
 
-Prana brings its public breathwork catalog and guided-session protocol into Claude. Ask about a technique, compare a few, get a conservative recommendation for how you want to feel, or follow a short guided session right in the conversation. When you want to keep practicing, open the matching session in the Prana app.
+Prana brings its public breathwork catalog and guided-session protocol into ChatGPT and Codex. Ask about a technique, compare a few, get a conservative recommendation for how you want to feel, or follow a short guided session right in the conversation. When you want to keep practicing, open the matching session in the Prana app.
 
 ## What you can ask
 
@@ -14,40 +14,24 @@ Prana brings its public breathwork catalog and guided-session protocol into Clau
 - "I have ten minutes and I'm new to this. What should I practice?"
 - "Who should avoid Kapalabhati?"
 
-## Shortcut commands
-
-In Claude Code, set up a session with one command. Where Claude can show Prana's timer, it starts when you press start.
-
-| Command | What it does |
-| --- | --- |
-| `/prana:breathe` | Sets up a one-minute Box Breathing session |
-| `/prana:breathe 4-7-8` | Sets up the technique you name, for 1 minute. Common names work: `box`, `4-7-8`, `ujjayi`, `humming bee` |
-| `/prana:breathe 4-7-8 5` | The technique you name, for the number of minutes you give (1 to 15) |
-| `/prana:calm` | Picks a gentle practice for stress and sets it up |
-| `/prana:focus` | Picks a practice for focus and sets it up |
-| `/prana:sleep` | Picks a wind-down practice for sleep and sets it up |
-
-Add a number of minutes to `calm`, `focus`, or `sleep`, for example `/prana:sleep 3`. For intermediate and advanced techniques, Claude shares the cautions and asks you to confirm before starting.
-
 ## What's included
 
 - **Prana MCP server**, a remote Streamable HTTP server at `https://pranabreathworks.com/api/mcp`. It needs no sign-in.
-- **Prana Breathwork Guide skill**, which helps Claude pick the right tool for each request and keep guidance brief.
-- **Four shortcut commands** for Claude Code, listed above.
+- **Prana Breathwork Guide skill**, which helps the assistant pick the right tool for each request and keep guidance brief.
 
 The server provides five read-only tools. None of them saves anything or changes an account:
 
 | Tool | What it does |
 | --- | --- |
 | `list_breathing_techniques` | Lists the published Prana techniques |
-| `get_breathing_technique` | Explains one technique: steps, timing, intensity, cautions, origin, and sources. Claude compares techniques by looking up each one |
+| `get_breathing_technique` | Explains one technique: steps, timing, intensity, cautions, origin, and sources. The assistant compares techniques by looking up each one |
 | `recommend_breathing_session` | Suggests a conservative session from your stated preferences, with cautions and up to two alternatives |
 | `prepare_guided_breathwork_session` | Prepares a short guided session with an in-chat timer where supported. The timer starts only when you press start |
 | `get_prana_session_link` | Returns a link to open the session in the Prana app, or the technique's page on the Prana website when the app can't open it |
 
 ## Breathing techniques
 
-Prana includes 23 techniques. You can ask for any of them by name, and guided sessions run from 1 to 15 minutes in whole minutes. Each technique has a page with steps, cautions, and sources at https://pranabreathworks.com/techniques.
+Prana includes 23 techniques. You can ask for any of them by name, and guided sessions run from 1 to 15 minutes in whole minutes. Intense techniques are kept shorter, and Kapalabhati includes a minute of rest after every 20 pumps. Each technique has a page with steps, cautions, and sources at https://pranabreathworks.com/techniques.
 
 ### Beginner
 
@@ -70,7 +54,7 @@ Prana includes 23 techniques. You can ask for any of them by name, and guided se
 
 ### Intermediate and advanced
 
-These need more practice, and each has its own cautions, such as pregnancy, heart conditions, high blood pressure, or anxiety. Claude shares them when you ask about a technique or start a session.
+These need more practice, and each has its own cautions, such as pregnancy, heart conditions, high blood pressure, or anxiety. The assistant shares them when you ask about a technique or start a session.
 
 | Technique | Also known as | Level | Good for | Breath holds |
 | --- | --- | --- | --- | --- |
@@ -88,7 +72,7 @@ Agnisar is explained with its cautions only. Prana doesn't time it or recommend 
 
 ## Privacy and safety
 
-- No account or sign-in needed. The plugin works without a Prana account, and you don't need the Prana app to use it in Claude.
+- No account or sign-in needed. The plugin works without a Prana account, and you don't need the Prana app to use it here.
 - Anonymous and read-only. The plugin doesn't access your Prana account, practice history, mood, biometrics, subscriptions, or health data, and it doesn't write anything.
 - General wellness only. Prana doesn't diagnose, treat, or prescribe. Stop any practice if you feel dizzy, short of breath, or uncomfortable, and talk to a clinician about medical conditions.
 - Sessions are short and start only when you ask for them.
