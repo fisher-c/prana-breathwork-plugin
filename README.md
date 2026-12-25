@@ -22,7 +22,7 @@ In Claude Code, set up a session with one command. Where Claude can show Prana's
 | --- | --- |
 | `/prana:breathe` | Sets up a one-minute Box Breathing session |
 | `/prana:breathe 4-7-8` | Sets up the technique you name, for 1 minute. Common names work: `box`, `4-7-8`, `ujjayi`, `humming bee` |
-| `/prana:breathe 4-7-8 5` | The technique you name, for the number of minutes you give (1 to 15) |
+| `/prana:breathe box 5` | The technique you name, for the number of minutes you give (1 to 15) |
 | `/prana:calm` | Picks a gentle practice for stress and sets it up |
 | `/prana:focus` | Picks a practice for focus and sets it up |
 | `/prana:sleep` | Picks a wind-down practice for sleep and sets it up |
@@ -47,7 +47,7 @@ The server provides five read-only tools. None of them saves anything or changes
 
 ## Breathing techniques
 
-Prana includes 23 techniques. You can ask for any of them by name, and guided sessions run from 1 to 15 minutes in whole minutes. Each technique has a page with steps, cautions, and sources on the [Prana website](https://pranabreathworks.com/techniques).
+Prana includes 23 techniques. You can ask for any of them by name, and guided sessions run from 1 to 15 minutes in whole minutes. Intense techniques are kept shorter, and Kapalabhati includes a minute of rest after every 20 pumps. Each technique has a page with steps, cautions, and sources on the [Prana website](https://pranabreathworks.com/techniques).
 
 ### Beginner
 

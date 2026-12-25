@@ -42,7 +42,7 @@ Follow the returned phase timing and narration exactly. Use a local clock; do no
 
 If the host cannot reliably conduct the requested modality, offer a text protocol or a Prana app handoff.
 
-Never offer or construct a session longer than 15 minutes. Do not offer a host-invented longer session, chain multiple sessions, or suggest pacing a Prana technique beyond 15 minutes after refusing an unsupported duration.
+Never offer or construct a session longer than 15 minutes, or longer than a technique's own `guidedSession.maximumMinutes`. Do not offer a host-invented longer session, chain multiple sessions, or suggest pacing a Prana technique beyond 15 minutes after refusing an unsupported duration.
 
 ## Keep the safety boundary
 
