@@ -13,6 +13,9 @@ Prana brings its public breathwork catalog and guided-session protocol into Clau
 - "How do I do a physiological sigh?"
 - "I have ten minutes and I'm new to this. What should I practice?"
 - "Who should avoid Kapalabhati?"
+- In a voice conversation: "Long day. Talk me through the calming breath for two minutes"
+
+By voice, Claude leads the practice itself: it opens with what you told it, teaches the breath, counts every round, and asks how it felt. The words are new each time. The timing and cautions are always Prana's.
 
 ## Shortcut commands
 
@@ -35,14 +38,15 @@ Add a number of minutes to `calm`, `focus`, or `sleep`, for example `/prana:slee
 - **Prana Breathwork Guide skill**, which helps Claude pick the right tool for each request and keep guidance brief.
 - **Four shortcut commands** for Claude Code, listed above.
 
-The server provides five read-only tools. None of them saves anything or changes an account:
+The server provides six read-only tools. None of them saves anything or changes an account:
 
 | Tool | What it does |
 | --- | --- |
 | `list_breathing_techniques` | Lists the published Prana techniques |
 | `get_breathing_technique` | Explains one technique: steps, timing, intensity, cautions, origin, and sources. Claude compares techniques by looking up each one |
 | `recommend_breathing_session` | Suggests a conservative session from your stated preferences, with cautions and up to two alternatives |
-| `prepare_guided_breathwork_session` | Prepares a short guided session with an in-chat timer where supported. The timer starts only when you press start |
+| `prepare_guided_breathwork_session` | Prepares a short guided session with an in-chat timer where supported, or a guide for leading it aloud. The timer shows the technique's own animated drawing where Prana has one, and starts only when you press start |
+| `prepare_breathwork_routine` | Combines up to three techniques into one practice of 3 to 15 minutes |
 | `get_prana_session_link` | Returns a link to open the session in the Prana app, or the technique's page on the Prana website when the app can't open it |
 
 ## Breathing techniques
