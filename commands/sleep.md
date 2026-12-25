@@ -3,7 +3,7 @@ description: Set up a short wind-down breathing session chosen by Prana
 argument-hint: "[minutes]"
 ---
 
-The user wants a wind-down Prana breathing session now. They may be winding down for sleep or rest. Extra details from the user: "$ARGUMENTS"
+The user wants a wind-down Prana breathing session now. They may be winding down for sleep or rest. Anything they typed after the command is extra detail; it may be empty.
 
 Use the Prana MCP tools and follow the `prana-breathwork-guide` skill.
 

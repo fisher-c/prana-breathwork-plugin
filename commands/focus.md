@@ -3,7 +3,7 @@ description: Set up a short focus breathing session chosen by Prana
 argument-hint: "[minutes]"
 ---
 
-The user wants a focus Prana breathing session now. They may be wanting to concentrate or get clear-headed. Extra details from the user: "$ARGUMENTS"
+The user wants a focus Prana breathing session now. They may be wanting to concentrate or get clear-headed. Anything they typed after the command is extra detail; it may be empty.
 
 Use the Prana MCP tools and follow the `prana-breathwork-guide` skill.
 

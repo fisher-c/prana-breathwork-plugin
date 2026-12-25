@@ -3,7 +3,7 @@ description: Set up a short calming breathing session chosen by Prana
 argument-hint: "[minutes]"
 ---
 
-The user wants a calming Prana breathing session now. They may be stressed, tense, or anxious and want to settle. Extra details from the user: "$ARGUMENTS"
+The user wants a calming Prana breathing session now. They may be stressed, tense, or anxious and want to settle. Anything they typed after the command is extra detail; it may be empty.
 
 Use the Prana MCP tools and follow the `prana-breathwork-guide` skill.
 

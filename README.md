@@ -47,7 +47,7 @@ The server provides five read-only tools. None of them saves anything or changes
 
 ## Breathing techniques
 
-Prana includes 23 techniques. You can ask for any of them by name, and guided sessions run from 1 to 15 minutes in whole minutes. Each technique has a page with steps, cautions, and sources at https://pranabreathworks.com/techniques.
+Prana includes 23 techniques. You can ask for any of them by name, and guided sessions run from 1 to 15 minutes in whole minutes. Each technique has a page with steps, cautions, and sources on the [Prana website](https://pranabreathworks.com/techniques).
 
 ### Beginner
 
@@ -93,11 +93,10 @@ Agnisar is explained with its cautions only. Prana doesn't time it or recommend 
 - General wellness only. Prana doesn't diagnose, treat, or prescribe. Stop any practice if you feel dizzy, short of breath, or uncomfortable, and talk to a clinician about medical conditions.
 - Sessions are short and start only when you ask for them.
 
-Privacy policy: https://pranabreathworks.com/privacy
-Terms: https://pranabreathworks.com/terms
+Read the [privacy policy](https://pranabreathworks.com/privacy) and [terms](https://pranabreathworks.com/terms).
 
 ## Support
 
-- Website: https://pranabreathworks.com/ai
-- Support: https://pranabreathworks.com/support
+- [Prana for AI assistants](https://pranabreathworks.com/ai)
+- [Support](https://pranabreathworks.com/support)
 - Email: prana@pranabreathworks.com

@@ -3,7 +3,7 @@ description: Set up a guided Prana breathing session (Box Breathing for 1 minute
 argument-hint: "[technique] [minutes]"
 ---
 
-The user wants a guided Prana breathing session now. Their request: "$ARGUMENTS"
+The user wants a guided Prana breathing session now. Their request is whatever they typed after the command; it may be empty.
 
 Use the Prana MCP tools and follow the `prana-breathwork-guide` skill.
 
