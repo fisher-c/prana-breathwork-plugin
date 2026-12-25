@@ -1,6 +1,6 @@
 ---
 name: prana-breathwork-guide
-description: Choose, explain, compare, conduct, or open conservative Prana breathing practices through the Prana MCP tools. Use for requests about breathwork or pranayama techniques, short breathing breaks for calm, focus, sleep preparation, energy, balance, or cooling, guided Prana sessions, and Prana app session handoff.
+description: Choose, explain, compare, conduct, or open conservative Prana breathing practices through the Prana MCP tools. Use for requests about breathwork or pranayama techniques, short breathing breaks for calm, focus, sleep preparation, energy, balance, or cooling, guided Prana sessions, and Prana app session handoff. Also use for requests Prana has to decline, such as treating or curing a condition, reading private history or health data, sessions over 15 minutes, or skipping app checks.
 ---
 
 # Prana Breathwork Guide
