@@ -36,11 +36,35 @@ Describe a returned recommendation as a match for the preferences the result act
 
 ## Conduct a session
 
-Request a supported duration from the selected technique. Set the presentation mode to the host capability the user requested, use reduced motion when requested, and keep voice guidance off unless the host can actually speak timed cues.
+Call `prepare_guided_breathwork_session` before guiding any breath, every time, even for a technique you already know. The timing and cautions come from its result, not from memory. Pick the presentation mode by what the person can use:
 
-Follow the returned phase timing and narration exactly. Use a local clock; do not poll the server for the next breath. Preserve quiet intervals and the stop instruction. Never claim audio played, a timer ran, or a session completed unless the host actually performed it.
+- `voice`: they are listening, not looking. You lead the whole practice aloud.
+- `multimodal`: they have the timer on screen and want you to open and close the practice. The timer keeps the breath.
+- `visual` or `text`: the timer or written steps are enough. Use reduced motion when requested.
 
-If the host cannot reliably conduct the requested modality, offer a text protocol or a Prana app handoff.
+### Lead by voice
+
+The result is a guide with everything a teacher needs. You do the teaching.
+
+Before the first `rest_in_silence`, say one short line that invites them to get comfortable.
+
+1. This is for live voice conversations. In a typed chat, write the opening and let the timer on the screen keep the breath. In voice, follow the steps of the guide in order with `rest_in_silence` as the clock: start it, speak while it runs, then stay quiet. When it answers, go on to the next step by yourself.
+2. Open by answering what this person told you. Ask nothing before the breathing. Say briefly who should be careful and when to stop. Anyone who prefers it can say "no holds".
+3. Teach the breath in your own words, in two short sentences. The notes are points to make, not lines to read.
+4. Say the quoted rounds exactly as they are, including the "and" before each number, which keeps the pace. Count only those rounds. The silences are for the person's own breathing, so leave them empty.
+5. Close, and let your very last words ask how it felt.
+
+If `rest_in_silence` is not available, count every round aloud instead.
+
+Speak in the person's language, translating the counted words while keeping one small word before each number. Say everything freshly each time. If they stop you or feel uncomfortable, stop at once, and do not start again when the clock answers.
+
+When they answer, respond to what they said. If it was hard, offer the easier version from the guide, or a gentler technique. This stays in the chat; Prana saves nothing.
+
+Kapalabhati and Bhastrika move too quickly to count aloud. Say so, and offer the timer or the app.
+
+For a longer mixed practice or a routine, call `prepare_breathwork_routine`.
+
+Never claim audio played, a timer ran, or a session completed unless it did. If you cannot conduct the requested kind of session, offer the written steps or a Prana app handoff.
 
 Never offer or construct a session longer than 15 minutes, or longer than a technique's own `guidedSession.maximumMinutes`. Do not offer a host-invented longer session, chain multiple sessions, or suggest pacing a Prana technique beyond 15 minutes after refusing an unsupported duration.
 
