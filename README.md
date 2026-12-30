@@ -15,7 +15,7 @@ Prana brings its public breathwork catalog and guided-session protocol into Clau
 - "Who should avoid Kapalabhati?"
 - In a voice conversation: "Long day. Talk me through the calming breath for two minutes"
 
-By voice, Claude leads the practice itself: it opens with what you told it, teaches the breath, counts the first rounds with you, leaves you silence to breathe, and asks how it felt. The words are new each time. The timing and cautions are always Prana's.
+By voice, Claude leads the practice itself: it opens with what you told it, teaches the breath, counts with you, leaves you silence to breathe in sessions of about two minutes or more, and asks how it felt. The words are new each time. The timing and cautions are always Prana's.
 
 ## Shortcut commands
 
